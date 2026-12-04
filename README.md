@@ -2,13 +2,13 @@
 
 Robot teleoperado sobre orugas que recoge latas de la arena con una rampa de barras y una escobilla giratoria, las almacena en una tolva y clasifica su color. Proyecto de Integración Mecatrónica, Universidad Iberoamericana (2026).
 
-**Documentación:** https://emilioa12.github.io/robot-limpia-playas/
+**Documentación:** https://joelriovalle.github.io/robot-limpia-playas/
 
 ![Robot ensamblado](evidencias/fotos-reporte/ensamble-en-laboratorio.jpg)
 
 | | |
 |---|---|
-| Equipo | Emilio Acuña, Joel Riovalle y Alonso Cruz |
+| Equipo | Emilio Acuña, Joel Rio Valle Ortiz y Alonso Cruz |
 | Docentes | Huber Giron y Janet Lopez |
 | Control | 2 × ESP32-C3 SuperMini (MicroPython), enlace UART |
 | Mando | App *Arduino Bluetooth Control* por BLE |

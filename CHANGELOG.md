@@ -1,5 +1,11 @@
 # Cambios
 
+## 2026-12-04 · Video de movimiento y contratiempos
+
+- Video P-03 del control de las dos orugas desde la app BLE.
+- Problemas y soluciones documentados por sistema: movimiento, app, recolección, sensores, UART e integración.
+- Evidencia de P-03 y conclusiones actualizadas sin presentar la prueba elevada como validación sobre arena.
+
 ## 2026-12-04 · Pruebas de recolección y sensado
 
 - P-04 corregida: la escobilla no levanta la lata. Nueva P-05: el mecanismo sube papel arrugado (video).
