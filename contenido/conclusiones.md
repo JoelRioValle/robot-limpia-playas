@@ -15,11 +15,22 @@
 
 ## Conclusiones
 
-1. **Movilidad.** La prueba de la V0 mostró que el par era el factor limitante en arena (0.2 N·m frente a ≈ 1 N·m). La V1 usa un chasis de orugas con motores de 12 V, que reparte la carga y aumenta la tracción; su desempeño en arena aún debe medirse.
+1. **Movilidad.** La prueba de la V0 mostró que el par era el factor limitante en arena (0.2 N·m frente a ≈ 1 N·m). La V1 usa un chasis de orugas con motores de 12 V. La prueba P-03 confirmó en banco el avance, retroceso y los giros desde la app; su desempeño con el peso completo sobre arena aún debe medirse.
 2. **Recolección.** La rampa con escobilla sube objetos ligeros a la tolva con un solo actuador encendido/apagado (P-05), pero no levantó una lata ni con más haces de cerdas (P-02, P-04). El requisito R02 no se cumple con este mecanismo. La separación libre de 27 mm entre barras sí cumple su función: retiene objetos del tamaño de una lata (≈ 66 mm) y deja pasar las cerdas.
 3. **Percepción.** El conteo con el IR y el envío del tipo de lata a la app funcionan en banco (P-06). La clasificación entre las referencias gris y roja dio A y B, pero también varias lecturas `U`, porque la prueba se hizo con los sensores en la mano y sin una distancia fija.
 4. **Electrónica.** Repartir el control en dos ESP32-C3 separa la tracción (con BLE) de los sensores y la escobilla, y deja pines libres para añadir autonomía. Los adaptadores de nivel protegen las entradas de 3.3 V frente a sensores de 5 V.
 5. **Software.** El firmware prioriza la seguridad: rampas de aceleración, paro al soltar el mando o perder la conexión, escobilla condicionada a un latido reciente y a que haya operador, y tramas UART con CRC y número de secuencia. La clasificación por proporciones RGB/C con calibración guardada en flash tolera cambios de intensidad de luz, pero no de color de la luz ni de orientación de la lata.
+
+## Problemas y contratiempos por sistema
+
+| Sistema | Problema observado | Consecuencia | Acción tomada y resultado |
+|---|---|---|---|
+| Movimiento mecánico | El prototipo V0 tenía aproximadamente 0.2 N·m de par frente a ≈ 1 N·m estimado para moverse en arena. | Las orugas giraban, pero el robot no avanzaba sin ayuda. | Se sustituyó por el chasis V1 con motores de 12 V. La prueba P-03 confirmó el control de ambas orugas, sus sentidos y los giros en banco. |
+| Control desde el teléfono | El primer programa produjo `AttributeError: 'Orugas' object has no attribute 'bt'`; después, la app inicial detectaba `ORUGAS` pero no podía conectarse porque utilizaba Bluetooth clásico y el ESP32-C3 estaba programado con BLE. | No era posible mandar el robot desde el teléfono. | Se corrigió la inicialización del programa y se cambió a **Arduino Bluetooth Control de BroxCode** en modo BLE. La conducción quedó operativa, como muestra el video de P-03. |
+| Recolección | Los primeros haces de cerdas no tuvieron agarre suficiente. Agregar más cerdas tampoco permitió levantar una lata de aluminio. | La lata no subió por la rampa ni llegó a la tolva. | Se verificó el mecanismo con papel arrugado: sí sube objetos ligeros, pero el requisito de recoger latas no queda demostrado con la escobilla actual. |
+| Sensores y clasificación | El TCS230 se probó sostenido con la mano, sin distancia ni iluminación constantes. | La app mostró correctamente tipos A y B, pero también varias lecturas `U` (desconocido). | Se guardaron referencias de calibración y se confirmó el conteo con el IR; para repetir la prueba se debe fijar la posición del sensor respecto a la lata. |
+| Comunicación entre placas | Durante la prueba A–B, la consola del ESP A mostró caracteres ilegibles y `SyntaxError` al recibir datos, por lo que no se podía distinguir si el problema provenía del enlace UART o de la entrada interpretada por Thonny. | Se detuvo temporalmente la integración completa de tracción, sensores y app. | Se aisló el subsistema y se conectó el ESP B directamente al teléfono. Así se comprobó que el conteo y el envío del tipo de lata sí funcionan por separado. |
+| Integración | El movimiento, la recolección ligera y el sensado se validaron en ensayos separados. | Aún no existe una prueba continua que demuestre conducir, recoger una lata, contarla y clasificarla en una sola operación. | Las pruebas por bloques permitieron localizar cada problema sin atribuirlo al sistema completo; los resultados individuales quedan documentados en P-03, P-05 y P-06. |
 
 ## Limitaciones y trabajo futuro
 
@@ -45,6 +56,7 @@
 | Planos de fabricación | [planos-robot-limpia-playas.pdf](assets/planos/planos-robot-limpia-playas.pdf) | B08 |
 | Firmware | [Placa A](assets/firmware/placa_a_main.py) · [Placa B](assets/firmware/placa_b_main.py) | B19–B24 |
 | Video prueba en arena V0 | [v0-prueba-arena.mp4](assets/evidencias/v0-prueba-arena.mp4) | B12, B29 |
+| Video control de movimiento V1 | [v1-control-movimiento.mp4](assets/evidencias/v1-control-movimiento.mp4) | B12, B21, B27 |
 | Video recolección de papel | [v1-recoleccion-papel.mp4](assets/evidencias/v1-recoleccion-papel.mp4) | B12, B27 |
 | Video conteo y clasificación | [v1-sensado-latas.mp4](assets/evidencias/v1-sensado-latas.mp4) | B18, B26, B27 |
 | Reporte de integración | [PDF](assets/evidencias/Integracion_y_Pruebas_Robot_Limpiaplayas.pdf) | B12, B25–B29 |
@@ -59,4 +71,3 @@
 - [ ] Capturas de la app configurada.
 - [ ] Planos acotados en PDF y parámetros de impresión.
 - [ ] Foto final de la integración con batería y elementos señalados.
-- [ ] Subir el video del control de orugas desde la app (`v01_orugas_app_control.mp4`).

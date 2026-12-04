@@ -44,7 +44,7 @@ El control se reparte entre dos ESP32-C3 SuperMini: la **placa A** recibe las ó
 
 | | |
 |---|---|
-| Integrantes | Emilio Acuña, Joel Riovalle y Alonso Cruz |
+| Integrantes | Emilio Acuña, Joel Rio Valle Ortiz y Alonso Cruz |
 | Institución | Universidad Iberoamericana |
 | Asignatura | Integración Mecatrónica |
 | Docentes | Huber Giron y Janet Lopez |

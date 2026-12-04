@@ -132,7 +132,7 @@ La interfaz es la app **Arduino Bluetooth Control** en modo BLE. Se conecta al d
 7. Apagar la escobilla (`B:0;`). Ante cualquier problema, enviar `STOP;`.
 8. Al terminar, apagar el interruptor y desconectar la batería.
 
-**Panel de la app.** El panel muestra, entre otros datos, "Última lata" (A, B o U) y "Latas recogidas" (`TOTAL`), como se ve en la [figura 28](pruebas.html#resultados-de-pruebas) y en el video 3.
+**Panel de la app.** El panel muestra, entre otros datos, "Última lata" (A, B o U) y "Latas recogidas" (`TOTAL`), como se ve en la [figura 28](pruebas.html#resultados-de-pruebas) y en el video 4. El video 2 documenta el mando de movimiento de la V1 desde la misma app BLE.
 
 Pendiente: capturas de pantalla nítidas de la configuración de la app.
 

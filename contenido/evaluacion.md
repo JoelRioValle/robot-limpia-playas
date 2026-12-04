@@ -33,7 +33,7 @@ Puntaje acreditable con la evidencia actual (solo criterios que cumplen): **36 /
 | B09 | Registro de fabricación por versión | 3 | <span class="estado parcial">Parcial</span> | [Proceso y material por pieza; foto de las piezas impresas.](fabricacion.html#registro-de-fabricacion) | Impresora, parámetros, tiempos y ajustes. |
 | B10 | Secuencia de construcción y ensamblaje | 3 | <span class="estado parcial">Parcial</span> | [Secuencia de montaje en seis pasos con fotografías de las piezas y del armado.](fabricacion.html#secuencia-de-ensamblaje) | Fotografía de cada paso. |
 | B11 | Evidencia de las versiones ensambladas | 4 | <span class="estado parcial">Parcial</span> | [Fotografías del robot ensamblado, del chasis y del mecanismo.](fabricacion.html#evidencia-del-ensamble) | Foto final con batería y elementos señalados. |
-| B12 | Pruebas mecánicas | 3 | <span class="estado parcial">Parcial</span> | [Seis ensayos registrados con video: movilidad en arena (V0), captura de lata (falló) y de papel (correcto), con sus ajustes.](pruebas.html#resultados-de-pruebas) | Prueba de movilidad en arena con la V1. |
+| B12 | Pruebas mecánicas | 3 | <span class="estado parcial">Parcial</span> | [Seis ensayos registrados; videos de movilidad V0, control de orugas V1, recolección ligera y sensado, con sus ajustes.](pruebas.html#resultados-de-pruebas) | Prueba de movilidad en arena con la V1. |
 
 ## 3. Electrónica
 
@@ -44,7 +44,7 @@ Puntaje acreditable con la evidencia actual (solo criterios que cumplen): **36 /
 | B15 | Esquemático completo y editable | 4 | <span class="estado parcial">Parcial</span> | [Diagramas de conexión del circuito instalado (generados de un CSV) y esquemático KiCad V8.](electronica.html#conexiones-de-la-placa-a) | Actualizar en KiCad la alimentación de TB2 desde la batería. |
 | B16 | Diseño de tarjeta y archivos de fabricación | 4 | <span class="estado parcial">Parcial</span> | [Proyectos KiCad de las dos tarjetas con vistas de PCB.](electronica.html#tarjetas) | Archivos Gerber y de perforación. |
 | B17 | Manufactura y montaje electrónico | 3 | <span class="estado parcial">Parcial</span> | [Fotografías de las tarjetas perforadas Steren y pruebas de banco.](electronica.html#tarjetas) | Foto de la tarjeta B terminada y correcciones hechas. |
-| B18 | Pruebas electrónicas por bloques | 3 | <span class="estado parcial">Parcial</span> | [Protocolo por bloques; bloque de sensores IR + color + enlace UART probado en banco (video 3).](electronica.html#pruebas-por-bloques) | Mediciones de voltaje y corriente registradas. |
+| B18 | Pruebas electrónicas por bloques | 3 | <span class="estado parcial">Parcial</span> | [Protocolo por bloques; sensores IR y color probados en banco y mostrados en la app (video 4).](electronica.html#pruebas-por-bloques) | Mediciones de voltaje y corriente registradas. |
 
 ## 4. Programación e interfaz
 
@@ -52,7 +52,7 @@ Puntaje acreditable con la evidencia actual (solo criterios que cumplen): **36 /
 |---|---|---:|---|---|---|
 | B19 | Arquitectura del software | 3 | <span class="estado cumple">Cumple</span> | [Diagrama de módulos de ambas placas, protocolo de órdenes y tramas UART.](software.html#arquitectura) | — |
 | B20 | Diagrama de flujo | 3 | <span class="estado cumple">Cumple</span> | [Diagramas de flujo de los lazos de la placa A y de la placa B.](software.html#diagramas-de-flujo) | — |
-| B21 | Interfaz y procedimiento de operación | 3 | <span class="estado parcial">Parcial</span> | [Configuración, calibración y procedimiento de operación; panel de la app en video y cuadros.](software.html#interfaz-y-operacion) | Capturas nítidas de la configuración de la app. |
+| B21 | Interfaz y procedimiento de operación | 3 | <span class="estado parcial">Parcial</span> | [Configuración, calibración y procedimiento de operación; control de orugas y panel de conteo mostrados en video.](software.html#interfaz-y-operacion) | Capturas nítidas de la configuración de la app. |
 | B22 | Librerías y dependencias | 3 | <span class="estado cumple">Cumple</span> | [Tabla de herramientas, módulos y versiones.](software.html#librerias-y-herramientas) | — |
 | B23 | Organización en funciones | 4 | <span class="estado cumple">Cumple</span> | [Tablas de clases y funciones de ambas placas con entrada, salida y propósito.](software.html#organizacion-en-funciones) | — |
 | B24 | Código fuente final descargable | 4 | <span class="estado cumple">Cumple</span> | [Código MicroPython de ambas placas, descargable, con versiones e instrucciones de carga.](software.html#codigo-fuente) | — |
@@ -63,7 +63,7 @@ Puntaje acreditable con la evidencia actual (solo criterios que cumplen): **36 /
 |---|---|---:|---|---|---|
 | B25 | Integración física de subsistemas | 3 | <span class="estado parcial">Parcial</span> | [Fotografías del cableado en la tolva y del montaje.](pruebas.html#integracion-fisica) | Foto con batería, placas y drivers instalados. |
 | B26 | Integración entre electrónica y software | 3 | <span class="estado parcial">Parcial</span> | [Tracción desde la app, conteo, clasificación y calibración verificados en banco con video.](pruebas.html#integracion-electronica-y-software) | Escobilla accionada desde la app en el robot. |
-| B27 | Pruebas de los modos de operación | 4 | <span class="estado parcial">Parcial</span> | [Videos de recolección (papel) y de conteo/clasificación; tracción en banco.](pruebas.html#modos-de-operacion) | Video de la conducción desde la app. |
+| B27 | Pruebas de los modos de operación | 4 | <span class="estado parcial">Parcial</span> | [Videos de conducción desde la app, recolección de papel y conteo/clasificación en banco.](pruebas.html#modos-de-operacion) | Video de la escobilla accionada desde la app y del paro total. |
 | B28 | Prueba funcional completa | 3 | <span class="estado pendiente">Pendiente</span> | [Protocolo definido; no se pudo hacer con latas porque la escobilla no las levanta.](pruebas.html#prueba-funcional-completa) | Prueba completa en un video continuo. |
 | B29 | Comparación de las versiones fabricadas | 3 | <span class="estado parcial">Parcial</span> | [Comparación V0 y V1 con fotografías y video de la prueba de la V0.](pruebas.html#comparacion-de-versiones) | Medir la V1 en la misma arena. |
 
