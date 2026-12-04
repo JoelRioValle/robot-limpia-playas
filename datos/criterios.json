@@ -115,7 +115,7 @@
   "peso": 3,
   "seccion": "pruebas",
   "estado": "Parcial",
-  "evidencia": "Seis ensayos registrados con video: movilidad en arena (V0), captura de lata (falló) y de papel (correcto), con sus ajustes.",
+  "evidencia": "Seis ensayos registrados; videos de movilidad V0, control de orugas V1, recolección ligera y sensado, con sus ajustes.",
   "enlace": "pruebas.html#resultados-de-pruebas",
   "falta": "Prueba de movilidad en arena con la V1."
  },
@@ -175,7 +175,7 @@
   "peso": 3,
   "seccion": "electronica",
   "estado": "Parcial",
-  "evidencia": "Protocolo por bloques; bloque de sensores IR + color + enlace UART probado en banco (video 3).",
+  "evidencia": "Protocolo por bloques; sensores IR y color probados en banco y mostrados en la app (video 4).",
   "enlace": "electronica.html#pruebas-por-bloques",
   "falta": "Mediciones de voltaje y corriente registradas."
  },
@@ -205,7 +205,7 @@
   "peso": 3,
   "seccion": "software",
   "estado": "Parcial",
-  "evidencia": "Configuración, calibración y procedimiento de operación; panel de la app en video y cuadros.",
+  "evidencia": "Configuración, calibración y procedimiento de operación; control de orugas y panel de conteo mostrados en video.",
   "enlace": "software.html#interfaz-y-operacion",
   "falta": "Capturas nítidas de la configuración de la app."
  },
@@ -265,9 +265,9 @@
   "peso": 4,
   "seccion": "pruebas",
   "estado": "Parcial",
-  "evidencia": "Videos de recolección (papel) y de conteo/clasificación; tracción en banco.",
+  "evidencia": "Videos de conducción desde la app, recolección de papel y conteo/clasificación en banco.",
   "enlace": "pruebas.html#modos-de-operacion",
-  "falta": "Video de la conducción desde la app."
+  "falta": "Video de la escobilla accionada desde la app y del paro total."
  },
  {
   "id": "B28",
