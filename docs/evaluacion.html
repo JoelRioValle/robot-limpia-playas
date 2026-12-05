@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Robot limpia playas teleoperado: diseño mecánico, electrónica, programación, integración y pruebas. Integración Mecatrónica, Universidad Iberoamericana."><meta name="theme-color" content="#175b59"><title>Autoevaluación · Robot limpia playas</title><link rel="stylesheet" href="assets/style.css"><script src="assets/site.js" defer></script></head>
-<body><a class="skip" href="#contenido">Saltar al contenido</a><aside class="sidebar" id="sidebar"><a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">≈</span><span>ROBOT<strong>Limpia playas</strong></span></a><p class="aside-caption">Integración Mecatrónica · 2026</p><nav aria-label="Documentación"><a href="index.html">Inicio</a><a href="concepto.html">1. Concepto y arquitectura</a><a href="mecanica.html">2. Diseño mecánico</a><a href="fabricacion.html">2.1 Fabricación y ensamblaje</a><a href="electronica.html">3. Electrónica</a><a href="software.html">4. Programación e interfaz</a><a href="pruebas.html">5. Integración y pruebas</a><a href="conclusiones.html">6. Conclusiones</a><a href="evaluacion.html" aria-current="page">Autoevaluación</a></nav><div class="aside-bottom">Actualizado · 4 de diciembre de 2026<br><a href="https://github.com/EmilioA12/robot-limpia-playas">Repositorio en GitHub</a></div></aside>
-<div class="page-shell"><header class="topbar"><button class="menu-button" type="button" aria-expanded="false" aria-controls="sidebar">Menú</button><span class="breadcrumb">Robot limpia playas / <strong>Autoevaluación</strong></span><div class="top-actions"><button class="search-button" type="button" id="open-search">Buscar</button><a href="https://github.com/EmilioA12/robot-limpia-playas">GitHub</a></div></header><div class="document-layout"><main id="contenido" tabindex="-1"><article><h1 id="autoevaluacion">Autoevaluación</h1>
+<body><a class="skip" href="#contenido">Saltar al contenido</a><aside class="sidebar" id="sidebar"><a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">≈</span><span>ROBOT<strong>Limpia playas</strong></span></a><p class="aside-caption">Integración Mecatrónica · 2026</p><nav aria-label="Documentación"><a href="index.html">Inicio</a><a href="concepto.html">1. Concepto y arquitectura</a><a href="mecanica.html">2. Diseño mecánico</a><a href="fabricacion.html">2.1 Fabricación y ensamblaje</a><a href="electronica.html">3. Electrónica</a><a href="software.html">4. Programación e interfaz</a><a href="pruebas.html">5. Integración y pruebas</a><a href="conclusiones.html">6. Conclusiones</a><a href="evaluacion.html" aria-current="page">Autoevaluación</a></nav><div class="aside-bottom">Actualizado · 4 de diciembre de 2026<br><a href="https://github.com/JoelRioValle/robot-limpia-playas">Repositorio en GitHub</a></div></aside>
+<div class="page-shell"><header class="topbar"><button class="menu-button" type="button" aria-expanded="false" aria-controls="sidebar">Menú</button><span class="breadcrumb">Robot limpia playas / <strong>Autoevaluación</strong></span><div class="top-actions"><button class="search-button" type="button" id="open-search">Buscar</button><a href="https://github.com/JoelRioValle/robot-limpia-playas">GitHub</a></div></header><div class="document-layout"><main id="contenido" tabindex="-1"><article><h1 id="autoevaluacion">Autoevaluación</h1>
 <p class="lead">Estado de la evidencia frente a los 31 criterios de la <a href="https://hubergiron.github.io/Integracion-mecatronica/evaluacion-resumida.html">rúbrica resumida</a>. Un criterio se marca <em>Cumple</em> solo si toda su evidencia está publicada y corresponde a la versión física presentada.</p>
 
 <table>
@@ -158,7 +158,7 @@
 <td>Pruebas mecánicas</td>
 <td style="text-align: right;">3</td>
 <td><span class="estado parcial">Parcial</span></td>
-<td><a href="pruebas.html#resultados-de-pruebas">Seis ensayos registrados con video: movilidad en arena (V0), captura de lata (falló) y de papel (correcto), con sus ajustes.</a></td>
+<td><a href="pruebas.html#resultados-de-pruebas">Seis ensayos registrados; videos de movilidad V0, control de orugas V1, recolección ligera y sensado, con sus ajustes.</a></td>
 <td>Prueba de movilidad en arena con la V1.</td>
 </tr>
 </tbody>
@@ -221,7 +221,7 @@
 <td>Pruebas electrónicas por bloques</td>
 <td style="text-align: right;">3</td>
 <td><span class="estado parcial">Parcial</span></td>
-<td><a href="electronica.html#pruebas-por-bloques">Protocolo por bloques; bloque de sensores IR + color + enlace UART probado en banco (video 3).</a></td>
+<td><a href="electronica.html#pruebas-por-bloques">Protocolo por bloques; sensores IR y color probados en banco y mostrados en la app (video 4).</a></td>
 <td>Mediciones de voltaje y corriente registradas.</td>
 </tr>
 </tbody>
@@ -260,7 +260,7 @@
 <td>Interfaz y procedimiento de operación</td>
 <td style="text-align: right;">3</td>
 <td><span class="estado parcial">Parcial</span></td>
-<td><a href="software.html#interfaz-y-operacion">Configuración, calibración y procedimiento de operación; panel de la app en video y cuadros.</a></td>
+<td><a href="software.html#interfaz-y-operacion">Configuración, calibración y procedimiento de operación; control de orugas y panel de conteo mostrados en video.</a></td>
 <td>Capturas nítidas de la configuración de la app.</td>
 </tr>
 <tr>
@@ -323,8 +323,8 @@
 <td>Pruebas de los modos de operación</td>
 <td style="text-align: right;">4</td>
 <td><span class="estado parcial">Parcial</span></td>
-<td><a href="pruebas.html#modos-de-operacion">Videos de recolección (papel) y de conteo/clasificación; tracción en banco.</a></td>
-<td>Video de la conducción desde la app.</td>
+<td><a href="pruebas.html#modos-de-operacion">Videos de conducción desde la app, recolección de papel y conteo/clasificación en banco.</a></td>
+<td>Video de la escobilla accionada desde la app y del paro total.</td>
 </tr>
 <tr>
 <td>B28</td>
@@ -374,5 +374,5 @@
 <td>Video de la prueba completa con la V1.</td>
 </tr>
 </tbody>
-</table></article><nav class="pager" aria-label="Páginas del proyecto"><a href="conclusiones.html"><small>Anterior</small><span>6. Conclusiones</span></a></nav><footer>Robot limpia playas · Emilio Acuña, Joel Riovalle y Alonso Cruz · Universidad Iberoamericana, 2026.<br>Documentación redactada con apoyo de IA para organizar el texto y generar diagramas; el contenido técnico y las evidencias son del equipo.</footer></main><nav class="page-toc" aria-label="En esta página"><strong>En esta página</strong><a href="#1-concepto-y-definicion">1. Concepto y definición</a><a href="#2-mecanica-y-fabricacion">2. Mecánica y fabricación</a><a href="#3-electronica">3. Electrónica</a><a href="#4-programacion-e-interfaz">4. Programación e interfaz</a><a href="#5-integracion-y-pruebas">5. Integración y pruebas</a><a href="#6-conclusiones-y-entrega">6. Conclusiones y entrega</a></nav></div></div>
+</table></article><nav class="pager" aria-label="Páginas del proyecto"><a href="conclusiones.html"><small>Anterior</small><span>6. Conclusiones</span></a></nav><footer>Robot limpia playas · Emilio Acuña, Joel Rio Valle Ortiz y Alonso Cruz · Universidad Iberoamericana, 2026.<br>Documentación redactada con apoyo de IA para organizar el texto y generar diagramas; el contenido técnico y las evidencias son del equipo.</footer></main><nav class="page-toc" aria-label="En esta página"><strong>En esta página</strong><a href="#1-concepto-y-definicion">1. Concepto y definición</a><a href="#2-mecanica-y-fabricacion">2. Mecánica y fabricación</a><a href="#3-electronica">3. Electrónica</a><a href="#4-programacion-e-interfaz">4. Programación e interfaz</a><a href="#5-integracion-y-pruebas">5. Integración y pruebas</a><a href="#6-conclusiones-y-entrega">6. Conclusiones y entrega</a></nav></div></div>
 <dialog id="search-dialog" aria-labelledby="search-title"><div class="dialog-heading"><h2 id="search-title">Buscar en la documentación</h2><button type="button" id="close-search" aria-label="Cerrar búsqueda">Cerrar</button></div><label for="search-input">Tema, componente o criterio</label><input id="search-input" type="search" placeholder="Ej. TB6612FNG, escobilla, B15" autocomplete="off"><p id="search-status" role="status">Escribe para encontrar una sección.</p><ul id="search-results"></ul></dialog></body></html>
